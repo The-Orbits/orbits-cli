@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/The-Orbits/orbits-go v0.1.0
 	github.com/spf13/cobra v1.10.2
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/term v0.46.0
 )
 
